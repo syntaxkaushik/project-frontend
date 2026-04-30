@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Base URL for auth service
 // const API_URL = 'https://univent-auth-service.onrender.com/api/auth';
-const API_URL = 'http://localhost:8001/api/auth';
+const API_URL = 'https://project-backend-nw9d.onrender.com';
 
 // Create axios instance with default config
 const authApi = axios.create({
